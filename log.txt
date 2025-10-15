@@ -1,0 +1,3 @@
+2025-10-12 22:22:10,222 INFO получили запрос квитанции для пакета 654321ea6c2d401bbabef2f1d587d45c.cms
+2025-10-12 22:22:10,491 INFO квитанция для пакета: 654321ea6c2d401bbabef2f1d587d45c.cms найдена, отдаю пользователю
+2025-10-12 22:26:36,331 INFO C:\receipt_downloader\app\views.py changed, reloading.
